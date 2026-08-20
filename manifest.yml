@@ -1,0 +1,25 @@
+modules:
+  macro:
+    - key: static-macro-eap-hello-world-macro
+      resource: main
+      render: native
+      title: static-macro-eap
+      static:
+        function: static-render
+
+
+  function:
+    - key: static-render
+      handler: index.staticRender
+
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/2237ccc1-3339-4360-9e41-d8b594746224
+#  id: ari:cloud:ecosystem::app/b2ce925c-4c3c-4daf-bd4e-daf144412dc6

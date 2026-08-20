@@ -1,0 +1,4 @@
+allowBuilds:
+  '@forge/cli': true
+  cloudflared: true
+  keytar: true
